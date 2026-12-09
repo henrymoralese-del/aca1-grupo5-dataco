@@ -7,7 +7,7 @@ import pandas as pd
 import streamlit as st
 from train import CATEGORICAL, FEATURES, NUMERIC
 
-ARTIFACTS = Path(__file__).resolve().parent / "artefactos"
+ARTIFACTS = Path(__file__).resolve().parent
 
 
 @st.cache_resource
