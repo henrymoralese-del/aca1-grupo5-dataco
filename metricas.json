@@ -1,0 +1,139 @@
+{
+  "auditoria": {
+    "lineas": 180519,
+    "duplicados": 0,
+    "pedidos": 65752,
+    "dimension_productos": 118,
+    "cancelados": 2855,
+    "inconsistentes_no_cancelados": 0,
+    "pedidos_utiles": 62897
+  },
+  "umbral": 0.5,
+  "seleccionado_validacion": "Random Forest",
+  "modelos": {
+    "Regresión logística": {
+      "validacion": {
+        "precision": 0.8824466390570246,
+        "recall": 0.5376552795031055,
+        "f1": 0.6681944276926788,
+        "average_precision": 0.8305613231737847,
+        "matriz": [
+          [
+            3535,
+            369
+          ],
+          [
+            2382,
+            2770
+          ]
+        ]
+      },
+      "prueba": {
+        "precision": 0.8886866848650288,
+        "recall": 0.5376146788990825,
+        "f1": 0.6699439807934149,
+        "average_precision": 0.8103267279481601,
+        "matriz": [
+          [
+            3654,
+            367
+          ],
+          [
+            2520,
+            2930
+          ]
+        ]
+      }
+    },
+    "Random Forest": {
+      "validacion": {
+        "precision": 0.8513473497186852,
+        "recall": 0.5580357142857143,
+        "f1": 0.6741704771954509,
+        "average_precision": 0.8299563973357195,
+        "matriz": [
+          [
+            3402,
+            502
+          ],
+          [
+            2277,
+            2875
+          ]
+        ]
+      },
+      "prueba": {
+        "precision": 0.8874132206459402,
+        "recall": 0.5394495412844037,
+        "f1": 0.671003081136597,
+        "average_precision": 0.8122300657395355,
+        "matriz": [
+          [
+            3648,
+            373
+          ],
+          [
+            2510,
+            2940
+          ]
+        ]
+      }
+    },
+    "MLP": {
+      "validacion": {
+        "precision": 0.8788261281161249,
+        "recall": 0.5405667701863354,
+        "f1": 0.6693906982333854,
+        "average_precision": 0.8303858507022107,
+        "matriz": [
+          [
+            3520,
+            384
+          ],
+          [
+            2367,
+            2785
+          ]
+        ]
+      },
+      "prueba": {
+        "precision": 0.8886866848650288,
+        "recall": 0.5376146788990825,
+        "f1": 0.6699439807934149,
+        "average_precision": 0.8105515185762562,
+        "matriz": [
+          [
+            3654,
+            367
+          ],
+          [
+            2520,
+            2930
+          ]
+        ]
+      }
+    }
+  },
+  "particiones": {
+    "entrenamiento": {
+      "n": 43608,
+      "tasa_retraso": 0.5733351678591084,
+      "inicio": "2015-01-01 00:00:00",
+      "fin": "2017-03-08 23:56:00"
+    },
+    "validacion": {
+      "n": 9056,
+      "tasa_retraso": 0.568904593639576,
+      "inicio": "2017-03-16 00:06:00",
+      "fin": "2017-08-28 23:52:00"
+    },
+    "prueba": {
+      "n": 9471,
+      "tasa_retraso": 0.5754408193432584,
+      "inicio": "2017-09-05 00:02:00",
+      "fin": "2018-01-31 23:38:00"
+    }
+  },
+  "sha256": "994b3c8d24049cc46bf20e8161fedece9a9b95376cc0dc929921d76cf6b9bc0d",
+  "sklearn": "1.8.0"
+}
